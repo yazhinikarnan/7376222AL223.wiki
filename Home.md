@@ -9,7 +9,8 @@ Welcome to the 7376222AL223 wiki!
 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/5350f9e4-0b0c-4f79-9084-c64f4fefbf30)
 
-3.
+3.Installed angular CLI 
+
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/cf31bc8c-4384-4598-9e2b-340d6f96dcd7)
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/ddad40a3-0231-4076-9bb8-dd8b897fd082)
 
