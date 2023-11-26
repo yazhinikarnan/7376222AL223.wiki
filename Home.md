@@ -1,8 +1,14 @@
 Welcome to the 7376222AL223 wiki!
+
 1.To Install node.js
+
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/fde7416f-8c67-4651-9406-2039a728bf06)
-2.
+
+2.Created folder node.js and printed hello world 
+
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/5350f9e4-0b0c-4f79-9084-c64f4fefbf30)
+
+3.
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/cf31bc8c-4384-4598-9e2b-340d6f96dcd7)
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/ddad40a3-0231-4076-9bb8-dd8b897fd082)
 
