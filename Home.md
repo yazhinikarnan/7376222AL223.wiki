@@ -7,8 +7,7 @@ Welcome to the 7376222AL223 wiki!
 
 2.Created folder node.js and printed hello world 
 
-![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/5350f9e4-0b0c-4f79-9084-c64f4fefbf30)
-3.Created folder 2_angular and Installed angular CLI 
+![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/5350f9e4-0b0c-4f79-9084-c64f4fefbf30)3.Created folder 2_angular and Installed angular CLI 
 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/cf31bc8c-4384-4598-9e2b-340d6f96dcd7)
 
