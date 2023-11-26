@@ -15,4 +15,9 @@ Welcome to the 7376222AL223 wiki!
 4.Created Angular Application 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/ddad40a3-0231-4076-9bb8-dd8b897fd082)
 
+5.Created folder express.js and executed a code
+
+![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/7b71090c-93f4-4e08-88d6-aca265066d09)
+
+
 
