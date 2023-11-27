@@ -27,6 +27,11 @@ Welcome to the 7376222AL223 wiki!
 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/8b881efd-6d5c-487c-bda5-bc2d3e59a399)
 
+7.Inserted data in MongoDB
+
+![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/f1a33315-8e5d-464f-aadc-2767bbc0c631)
+
+
 
 
 
