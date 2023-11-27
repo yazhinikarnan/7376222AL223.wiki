@@ -31,7 +31,7 @@ Welcome to the 7376222AL223 wiki!
 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/f1a33315-8e5d-464f-aadc-2767bbc0c631)
 
-8.Install necessary modules: express, mongoose and cors.
+8.Installed necessary modules: express, mongoose and cors.
 
 ![Screenshot 2023-11-27 120033](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/cde52d89-ea43-44b5-8247-e432efb2233e)
 
