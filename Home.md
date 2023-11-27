@@ -19,5 +19,10 @@ Welcome to the 7376222AL223 wiki!
 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/7b71090c-93f4-4e08-88d6-aca265066d09)
 
+5.Installed MongoDB
+
+![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/95cff65f-bee6-40b3-8b98-48f33dcb747a)
+
+
 
 
