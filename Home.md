@@ -23,6 +23,11 @@ Welcome to the 7376222AL223 wiki!
 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/95cff65f-bee6-40b3-8b98-48f33dcb747a)
 
+6.Created collection in MongoDB
+
+![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/8b881efd-6d5c-487c-bda5-bc2d3e59a399)
+
+
 
 
 
