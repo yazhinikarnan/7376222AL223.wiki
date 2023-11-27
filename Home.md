@@ -39,6 +39,11 @@ Welcome to the 7376222AL223 wiki!
 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/779d8af9-bcf6-4315-82ab-07670f6933d6)
 
+10.Connected Server to DataBase 
+
+![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/a0a2186f-6880-4d0a-960c-899506f244fb)
+
+
 
 
 
