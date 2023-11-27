@@ -43,6 +43,11 @@ Welcome to the 7376222AL223 wiki!
 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/a0a2186f-6880-4d0a-960c-899506f244fb)
 
+11.Installed Postman
+
+![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/77294fd3-8d7f-4cbc-a7aa-a2c36bf71521)
+
+
 
 
 
