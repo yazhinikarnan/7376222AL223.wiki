@@ -31,6 +31,11 @@ Welcome to the 7376222AL223 wiki!
 
 ![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/f1a33315-8e5d-464f-aadc-2767bbc0c631)
 
+8.Setup Express web server
+
+![image](https://github.com/yazhinikarnan/7376222AL223/assets/130955347/779d8af9-bcf6-4315-82ab-07670f6933d6)
+
+
 
 
 
